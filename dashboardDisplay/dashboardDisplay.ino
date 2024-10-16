@@ -5,9 +5,6 @@
 
 // SoftwareSerial mySerial(10, 11); // RX, TX
 
-
-fsdfs
-
 UTFT myGLCD(SSD1289, 38, 39, 40, 41);
 URTouch myTouch(6, 5, 4, 3, 2);
 
