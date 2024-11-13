@@ -198,7 +198,7 @@
 		(descr "9-pin D-Sub connector, horizontal/angled (90 deg), THT-mount, female, pitch 2.77x2.84mm, pin-PCB-offset 4.9399999999999995mm, distance of mounting holes 25mm, distance of mounting holes to PCB edge 7.4799999999999995mm, see https://disti-assets.s3.amazonaws.com/tonar/files/datasheets/16730.pdf")
 		(tags "9-pin D-Sub connector horizontal angled 90deg THT female pitch 2.77x2.84mm pin-PCB-offset 4.9399999999999995mm mounting-holes-distance 25mm mounting-hole-offset 25mm")
 		(property "Reference" "J1"
-			(at -5.54 -3.7 360)
+			(at -5.54 -3.7 0)
 			(layer "F.SilkS")
 			(uuid "6c25d4b1-887e-41dc-b8b1-65c10fb3393d")
 			(effects
@@ -209,7 +209,7 @@
 			)
 		)
 		(property "Value" "DE9_Plug_MountingHoles"
-			(at -6.08 -4 360)
+			(at -6.08 -4 0)
 			(layer "F.Fab")
 			(uuid "2c459e35-5357-4857-b981-8f138c396b74")
 			(effects
@@ -626,7 +626,7 @@
 			(uuid "9fee8087-c96c-4e6c-97f9-d3491dffe619")
 		)
 		(fp_text user "${REFERENCE}"
-			(at -5.54 11.265 360)
+			(at -5.54 11.265 0)
 			(layer "F.Fab")
 			(uuid "1c215144-26dd-4e32-977b-3875418e89e6")
 			(effects
@@ -4338,7 +4338,7 @@
 	(gr_poly
 		(pts
 			(xy 99 65) (xy 186 65) (xy 188.5 67.5) (xy 188.5 125) (xy 186 127.5) (xy 167.5 127.5) (xy 165 130)
-			(xy 165 134.5) (xy 162.5 137) (xy 99 137) (xy 96.5 134.5) (xy 96.5 67.5) (xy 96.5 67.5)
+			(xy 165 134.5) (xy 162.5 137) (xy 99 137) (xy 96.5 134.5) (xy 96.5 67.5)
 		)
 		(stroke
 			(width 0.05)
